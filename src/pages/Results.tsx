@@ -400,8 +400,8 @@ const Results = () => {
                     <div className="relative z-10 p-12 md:p-16 lg:p-24">
                       {isEditing ? (
                         !isMobile ? (
-                          <ResizablePanelGroup direction="horizontal" className="min-h-[75vh]">
-                            <ResizablePanel defaultSize={45} minSize={30}>
+                          <ResizablePanelGroup orientation="horizontal" className="min-h-[75vh]">
+                            <ResizablePanel defaultSize="45%" minSize="30%">
                                <div className="group relative pr-8">
                                   <div className="absolute -top-12 left-0 flex items-center gap-4">
                                     <div className="w-3 h-3 bg-red-500 rounded-full animate-pulse" />
@@ -416,7 +416,7 @@ const Results = () => {
                                </div>
                             </ResizablePanel>
                             <ResizableHandle withHandle className="bg-white/5 before:bg-primary/20" />
-                            <ResizablePanel defaultSize={55} minSize={30}>
+                            <ResizablePanel defaultSize="55%" minSize="30%">
                                <div className="pl-8 prose prose-invert prose-primary max-w-none prose-h1:font-heading prose-h1:font-black prose-h1:uppercase prose-h1:tracking-tighter prose-h1:text-5xl prose-h1:italic prose-h1:mb-8 prose-p:text-lg prose-p:leading-relaxed prose-p:text-white/90 prose-h2:font-heading prose-h2:italic prose-h2:text-3xl scrollbar-hide">
                                   <MarkdownRenderer content={editContent} />
                                </div>

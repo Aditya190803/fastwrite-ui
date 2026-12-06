@@ -22,12 +22,7 @@ const App = () => (
         <ErrorBoundary>
           <Toaster />
           <Sonner />
-          <BrowserRouter
-            future={{
-              v7_startTransition: true,
-              v7_relativeSplatPath: true,
-            }}
-          >
+          <BrowserRouter>
             <div className="flex flex-col min-h-screen bg-background text-foreground selection:bg-primary selection:text-black font-body overflow-x-clip">
               <div className="noise-bg" />
               <div className="grid-bg fixed inset-0 z-0 opacity-40 pointer-events-none" />

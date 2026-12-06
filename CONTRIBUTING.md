@@ -36,8 +36,8 @@ Please be respectful and constructive in all interactions. We welcome contributo
 
 ### Prerequisites
 
-- [Bun](https://bun.sh/) v1.0 or later
-- Node.js v18+ (optional, for compatibility)
+- [Bun](https://bun.sh/) v1.4.5 or later
+- Node.js 22.22.2+, 24.15.0+, or 26+ (optional, for running tools with Node.js)
 - Git
 
 ### Installation
