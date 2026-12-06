@@ -369,7 +369,7 @@ const Index = () => {
               await sleep(API_CONFIG.RETRY_DELAY_MS);
               return sendGenerateRequest(attempt + 1);
             }
-            throw new Error("Request timed out. The server might be overloaded.");
+            throw new Error("Request timed out. The server might be overloaded.", { cause: error });
           }
 
           if (shouldRetry) {

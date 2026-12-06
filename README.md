@@ -65,7 +65,7 @@ FastWrite UI is a modern React application that simplifies the creation of compr
 ## Quick Start
 
 ### Prerequisites
-- [Bun](https://bun.sh/) v1.0+ (recommended) or Node.js v18+
+- [Bun](https://bun.sh/) v1.4.5 or later
 
 ### Installation
 

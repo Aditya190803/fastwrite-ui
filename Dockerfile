@@ -1,13 +1,13 @@
 # Build stage
-FROM oven/bun:1 AS builder
+FROM oven/bun:1.4.5 AS builder
 
 WORKDIR /app
 
 # Copy package files
-COPY package.json bun.lockb ./
+COPY package.json bun.lock ./
 
 # Install dependencies
-RUN bun install --frozen-lockfile
+RUN bun install --frozen-lockfile --ignore-scripts
 
 # Copy source files
 COPY . .
@@ -16,7 +16,7 @@ COPY . .
 RUN bun run build
 
 # Production stage
-FROM nginx:alpine AS production
+FROM nginx:1.31.10-alpine AS production
 
 # Copy custom nginx config
 COPY docker/nginx.conf /etc/nginx/conf.d/default.conf
